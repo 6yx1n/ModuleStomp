@@ -1,0 +1,7 @@
+﻿cl : command line  warning D9025: overriding '/sdl' with '/GS-'
+  main.c
+     Creating library C:\Users\jack\source\repos\ModuleStop\x64\Release\ModuleStop.lib and object C:\Users\jack\source\repos\ModuleStop\x64\Release\ModuleStop.exp
+  Generating code
+  Not all modules are compiled with -Gy (function comdat), build without incremental LTCG.
+  Finished generating code
+  ModuleStop.vcxproj -> C:\Users\jack\source\repos\ModuleStop\x64\Release\ModuleStop.dll

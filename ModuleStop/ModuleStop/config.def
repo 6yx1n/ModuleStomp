@@ -1,0 +1,10 @@
+EXPORTS
+	;CreateServiceHost=CreateMoudle
+	;CreateServiceInvoker=CreateMoudle
+	;DestroyServiceHost=CreateMoudle
+	;DestroyServiceInvoker=CreateMoudle
+	;InitIPCCoreRuntime=CreateMoudle
+
+	execute_python_entrypoint=simpleCheck
+	simple_memlist=simpleCheck
+	simple_print=simpleCheck

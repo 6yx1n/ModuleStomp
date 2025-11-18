@@ -1,0 +1,10 @@
+﻿  main.c
+C:\Users\jack\source\repos\ModuleStop\main.c(241,9): warning C4477: 'printf' : format string '%ws' requires an argument of type 'unsigned short *', but variadic argument 1 has type 'CHAR *'
+      C:\Users\jack\source\repos\ModuleStop\main.c(241,9):
+      consider using '%hs' in the format string
+      C:\Users\jack\source\repos\ModuleStop\main.c(241,9):
+      consider using '%s' in the format string
+      C:\Users\jack\source\repos\ModuleStop\main.c(241,9):
+      consider using '%Ts' in the format string
+  
+  ModuleStop.vcxproj -> C:\Users\jack\source\repos\ModuleStop\x64\Debug\ModuleStop.exe
